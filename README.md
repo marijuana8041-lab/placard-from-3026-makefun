@@ -8,7 +8,7 @@ One deadpan, funny sentence: a museum wall card from the year 3026 explaining an
 
 The entry:
 
-> Charging Cable (2026). Humans carried one everywhere, yet never had one when needed. The ritual tangling suggests religious significance. Do not untangle: the knot is load-bearing.
+> Charging Cable (2026). Humans carried one everywhere, yet never had one to hand. The ritual tangling suggests religious significance. Do not untangle: the knot is load-bearing.
 
 ## Run it
 

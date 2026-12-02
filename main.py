@@ -9,7 +9,7 @@ Deterministic, standard library only, no network access.
 import os
 from pathlib import Path
 
-ENTRY = "Charging Cable (2026). Humans carried one everywhere, yet never had one when needed. The ritual tangling suggests religious significance. Do not untangle: the knot is load-bearing."
+ENTRY = "Charging Cable (2026). Humans carried one everywhere, yet never had one to hand. The ritual tangling suggests religious significance. Do not untangle: the knot is load-bearing."
 
 MAX_CHARS = 280
 
